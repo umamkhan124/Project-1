@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+[data-theme="purple"] {
+  --nv-header-bg: #261447;
+  --nv-header-border: rgba(255, 255, 255, 0.12);
+  --nv-primary: #4C2A85;
+  --nv-primary-hover: #3B1F6B;
+  --nv-accent: #EAB308;
+  --nv-accent-hover: #CA9A04;
+  --nv-accent-text: #1E1433;
+  --nv-success: #15803D;
+  --nv-success-hover: #166534;
+  --nv-canvas: #F7F6FA;
+  --nv-ink: #1E1433;
+}
+
+[data-theme="green"] {
+  --nv-header-bg: #113829;
+  --nv-header-border: rgba(255, 255, 255, 0.12);
+  --nv-primary: #15803D;
+  --nv-primary-hover: #166534;
+  --nv-accent: #EAB308;
+  --nv-accent-hover: #CA9A04;
+  --nv-accent-text: #113829;
+  --nv-success: #15803D;
+  --nv-success-hover: #166534;
+  --nv-canvas: #F5F8F6;
+  --nv-ink: #0F291E;
+}
+
+[data-theme="yellow"] {
+  --nv-header-bg: #3A2907;
+  --nv-header-border: rgba(255, 255, 255, 0.12);
+  --nv-primary: #B47B08;
+  --nv-primary-hover: #926206;
+  --nv-accent: #FACC15;
+  --nv-accent-hover: #EAB308;
+  --nv-accent-text: #271B04;
+  --nv-success: #15803D;
+  --nv-success-hover: #166534;
+  --nv-canvas: #FAF8F3;
+  --nv-ink: #271B04;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--nv-canvas);
+    color: var(--nv-ink);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes voicePulseBar {
+  0%, 100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.voice-bar {
+  animation: voicePulseBar 1.1s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-bar {
+    animation: none;
+  }
+}

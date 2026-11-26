@@ -1,0 +1,6 @@
+{
+  "name": "NyayaVoice",
+  "description": "AI-powered multilingual legal guidance and budget-aware lawyer recommendation platform in Hindi and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
